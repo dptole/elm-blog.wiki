@@ -4,4 +4,4 @@ You'll get more details about the creation of the blog, experiences using Elm an
 
 - [Docker][docker]
 
-[docker]: https://github.com/dptole/elm-blog/wiki/docker
+[docker]: https://github.com/dptole/elm-blog/wiki/Docker
