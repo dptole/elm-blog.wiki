@@ -1,6 +1,6 @@
 # Root user
 
-Whenever you boot the backend server some checks will be performed. One of them checks if the root user is available. In the negative case a user named "root" will be created with a randomly generated password. You can check its document at `/backend/db/root`, e.g.:
+Whenever you boot the backend server some checks will be performed. One of them checks if the root user is available. In the negative case a user named "root" will be created with a randomly generated password. You can check its document at `/backend/db/users/root`, e.g.:
 
 ```json
 {
