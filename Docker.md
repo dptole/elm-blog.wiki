@@ -45,7 +45,7 @@ This command runs many other commands, including [elm optimizations][elm_optimiz
 
 This whole process takes a few seconds due to the optimization step.
 
-If you want to edit backend or just run the build process again runt he command bellow:
+If you want to edit backend or just run the build process again run the command bellow:
 
 ```shell
 sudo docker exec elm-blog bash -c '
@@ -62,6 +62,12 @@ There is not much happening here:
 - Run the build process in the background
 
 You'll see all the build process and might catch errors. Just type CTRL+C to go back to the terminal.
+
+To enter the container:
+
+```shell
+sudo docker exec -ti elm-blog bash
+```
 
 To remove the container just run:
 
