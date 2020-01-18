@@ -6,7 +6,7 @@ You'll get more details about the creation of the blog, experiences using Elm an
   - [Docker][docker]
   - [Manual build][manual_build]
 
-- Boot prod
+- Build prod
   - [Database][database]
   - [Root user][root_user]
 
