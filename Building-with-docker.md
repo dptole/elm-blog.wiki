@@ -61,7 +61,19 @@ There is not much happening here:
 - Kill it;
 - Run the build process in the background
 
-You'll see all the build process and might catch errors. Just type CTRL+C to go back to the terminal.
+You'll see all the build process and might even catch errors. Just type CTRL+C to go back to the terminal.
+
+In case you just want to restart the backend server without running the build process run the command bellow:
+
+```shell
+sudo docker exec elm-blog bash -c '
+  server_pid="$(ps | grep -r '\''[0-9] node'\'' | awk '\''{print$1}'\'')";
+  kill $server_pid;
+  cd backend;
+  node app &
+'
+```
+
 
 To enter the container:
 
