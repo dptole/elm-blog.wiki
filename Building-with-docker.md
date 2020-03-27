@@ -91,3 +91,5 @@ sudo docker rm -f elm-blog
 [uglifyjs]: https://www.npmjs.com/package/uglify-js
 [elm_0.19.1]: https://github.com/elm/compiler/blob/24d3a89469e75cf7aa579442ecaf5ddfdd192ab2/installers/linux/README.md
 [elm_optimization]: https://guide.elm-lang.org/optimization/asset_size.html
+[docker_installer]: https://github.com/dptole/elm-blog/blob/master/docker/install-container.sh
+
