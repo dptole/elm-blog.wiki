@@ -35,7 +35,7 @@ This command runs many other commands, including [elm optimizations][elm_optimiz
 
 - Copy the /frontend/src/Main.elm file to a temporary one;
 - Edit `isProdEnv = False` to `isProdEnv = True` on the temporary file;
-- Run elm make --optimize using the temporary file. It outputs to elm.min.js;
+- Run `elm make --optimize` using the temporary file. It outputs to elm.min.js;
 - Delete the temporary file;
 - Compress and mangle elm.min.js according to the [instructions to optimize elm.min.js][elm_optimization];
 - Create the file /frontend/index.html using the optimized elm.min.js;
@@ -57,11 +57,10 @@ sudo docker exec elm-blog bash -c '
 
 There is not much happening here:
 
-- Get the prod server's process id;
-- Kill it;
+- Get the prod server's process id in order to terminate it;
 - Run the build process in the background
 
-You'll see all the build process and might even catch errors. Just type CTRL+C to go back to the terminal.
+You'll see all the build process and might even catch some errors. Just type CTRL+C to go back to the terminal.
 
 In case you just want to restart the backend server without running the build process run the command bellow:
 
