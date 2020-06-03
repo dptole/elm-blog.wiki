@@ -23,7 +23,7 @@ When the container is successfully created docker runs its [entrypoint][docker-e
 - Install [uglify-js@3.6.4][uglifyjs] for more optimized bundles;
 - Start the dev server in the background (`elm reactor --port 8080`);
 - Start the prod server in the background (`bash run.sh`);
-- Enter an infinite loop to avoid a server crash to restart the container. The loop sleeps for 2 ^ 20 seconds
+- Enter an infinite loop to avoid a server crash restarting the container. The loop sleeps for 2 ^ 20 seconds
 
 ## Build dev
 
