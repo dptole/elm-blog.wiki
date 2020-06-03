@@ -62,7 +62,7 @@ There is not much happening here:
 
 You'll see all the build process and might even catch some errors. Just type CTRL+C to go back to the terminal.
 
-In case you just want to restart the backend server without running the build process run the command bellow:
+In case you just want to restart the backend server without running the build process run the command below:
 
 ```shell
 sudo docker exec elm-blog bash -c '
